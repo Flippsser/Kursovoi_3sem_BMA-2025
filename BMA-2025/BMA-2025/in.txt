@@ -1,0 +1,35 @@
+main [
+    cout "Hello BMA-2025";
+    ^;
+    
+    var unsint x = 10;
+    var unsint y = 0xA;
+    var unsint z;
+    z = x + y;
+    cout "10 + 0xA = ";
+    cout z;
+    ^;
+    
+    var string s1 = "Test String";
+    var string s2 = "               ";
+    s2 = stringcpy(s2);
+    cout "Copied: ";
+    cout s2;
+    ^;
+    
+    var unsint len;
+    len = stringlen(s2);
+    cout "Length: ";
+    cout len;
+    ^;
+    
+    cout "Loop:";
+    ^;
+    
+    var unsint i;
+    for(i = 0; i < 5; i = i + 1) [
+        cout i;
+        cout " ";
+    ];
+    ^;
+]

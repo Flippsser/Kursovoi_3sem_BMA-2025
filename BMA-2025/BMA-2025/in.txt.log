@@ -1,0 +1,843 @@
+
+----------- œÓÚÓÍÓÎ ------------ ƒ‡Ú‡: 26.12.2025 13:51:55 ------------ 
+
+
+----- œ‡‡ÏÂÚ˚ --------
+-in: C:\Users\Misha\Desktop\FIT\Second_Kurs\ œŒ_ œ\Code\BMA-2025\BMA-2025\BMA-2025\in.txt
+-out: C:\Users\Misha\Desktop\FIT\Second_Kurs\ œŒ_ œ\Code\BMA-2025\BMA-2025\BMA-2025\out.asm
+-log: C:\Users\Misha\Desktop\FIT\Second_Kurs\ œŒ_ œ\Code\BMA-2025\BMA-2025\BMA-2025\in.txt.log
+---- »ÒıÓ‰Ì˚Â ‰‡ÌÌ˚Â ------
+ ÓÎË˜ÂÒÚ‚Ó ÒËÏ‚ÓÎÓ‚: 542
+œÓË„ÌÓËÓ‚‡ÌÓ:   0
+ ÓÎË˜ÂÒÚ‚Ó ÒÚÓÍ:  35
+
+------------------------------ “¿¡À»÷¿ À≈ —≈Ã  ------------------------
+
+|  N | À≈ —≈Ã¿ | —“–Œ ¿ | »Õƒ≈ — ¬ “» |
+|  0 |    m    |    1   |             |
+|  1 |    [    |    1   |             |
+|  2 |    o    |    2   |             |
+|  3 |    l    |    2   |       0     |
+|  4 |    ;    |    2   |             |
+|  5 |    ^    |    3   |             |
+|  6 |    ;    |    3   |             |
+|  7 |    n    |    5   |             |
+|  8 |    t    |    5   |             |
+|  9 |    i    |    5   |       1     |
+| 10 |    =    |    5   |             |
+| 11 |    l    |    5   |       2     |
+| 12 |    ;    |    5   |             |
+| 13 |    n    |    6   |             |
+| 14 |    t    |    6   |             |
+| 15 |    i    |    6   |       3     |
+| 16 |    =    |    6   |             |
+| 17 |    l    |    6   |       2     |
+| 18 |    ;    |    6   |             |
+| 19 |    n    |    7   |             |
+| 20 |    t    |    7   |             |
+| 21 |    i    |    7   |       4     |
+| 22 |    ;    |    7   |             |
+| 23 |    i    |    8   |       4     |
+| 24 |    =    |    8   |             |
+| 25 |    i    |    8   |       1     |
+| 26 |    +    |    8   |             |
+| 27 |    i    |    8   |       3     |
+| 28 |    ;    |    8   |             |
+| 29 |    o    |    9   |             |
+| 30 |    l    |    9   |       5     |
+| 31 |    ;    |    9   |             |
+| 32 |    o    |   10   |             |
+| 33 |    i    |   10   |       4     |
+| 34 |    ;    |   10   |             |
+| 35 |    ^    |   11   |             |
+| 36 |    ;    |   11   |             |
+| 37 |    n    |   13   |             |
+| 38 |    t    |   13   |             |
+| 39 |    i    |   13   |       6     |
+| 40 |    =    |   13   |             |
+| 41 |    l    |   13   |       7     |
+| 42 |    ;    |   13   |             |
+| 43 |    n    |   14   |             |
+| 44 |    t    |   14   |             |
+| 45 |    i    |   14   |       8     |
+| 46 |    =    |   14   |             |
+| 47 |    l    |   14   |       9     |
+| 48 |    ;    |   14   |             |
+| 49 |    i    |   15   |       8     |
+| 50 |    =    |   15   |             |
+| 51 |    i    |   15   |      10     |
+| 52 |    (    |   15   |             |
+| 53 |    i    |   15   |       8     |
+| 54 |    )    |   15   |             |
+| 55 |    ;    |   15   |             |
+| 56 |    o    |   16   |             |
+| 57 |    l    |   16   |      11     |
+| 58 |    ;    |   16   |             |
+| 59 |    o    |   17   |             |
+| 60 |    i    |   17   |       8     |
+| 61 |    ;    |   17   |             |
+| 62 |    ^    |   18   |             |
+| 63 |    ;    |   18   |             |
+| 64 |    n    |   20   |             |
+| 65 |    t    |   20   |             |
+| 66 |    i    |   20   |      12     |
+| 67 |    ;    |   20   |             |
+| 68 |    i    |   21   |      12     |
+| 69 |    =    |   21   |             |
+| 70 |    i    |   21   |      13     |
+| 71 |    (    |   21   |             |
+| 72 |    i    |   21   |       8     |
+| 73 |    )    |   21   |             |
+| 74 |    ;    |   21   |             |
+| 75 |    o    |   22   |             |
+| 76 |    l    |   22   |      14     |
+| 77 |    ;    |   22   |             |
+| 78 |    o    |   23   |             |
+| 79 |    i    |   23   |      12     |
+| 80 |    ;    |   23   |             |
+| 81 |    ^    |   24   |             |
+| 82 |    ;    |   24   |             |
+| 83 |    o    |   26   |             |
+| 84 |    l    |   26   |      15     |
+| 85 |    ;    |   26   |             |
+| 86 |    ^    |   27   |             |
+| 87 |    ;    |   27   |             |
+| 88 |    n    |   29   |             |
+| 89 |    t    |   29   |             |
+| 90 |    i    |   29   |      16     |
+| 91 |    ;    |   29   |             |
+| 92 |    c    |   30   |             |
+| 93 |    (    |   30   |             |
+| 94 |    i    |   30   |      16     |
+| 95 |    =    |   30   |             |
+| 96 |    l    |   30   |      17     |
+| 97 |    ;    |   30   |             |
+| 98 |    i    |   30   |      16     |
+| 99 |    <    |   30   |             |
+|100 |    l    |   30   |      18     |
+|101 |    ;    |   30   |             |
+|102 |    i    |   30   |      16     |
+|103 |    =    |   30   |             |
+|104 |    i    |   30   |      16     |
+|105 |    +    |   30   |             |
+|106 |    l    |   30   |      19     |
+|107 |    )    |   30   |             |
+|108 |    [    |   30   |             |
+|109 |    o    |   31   |             |
+|110 |    i    |   31   |      16     |
+|111 |    ;    |   31   |             |
+|112 |    o    |   32   |             |
+|113 |    l    |   32   |      20     |
+|114 |    ;    |   32   |             |
+|115 |    ]    |   33   |             |
+|116 |    ;    |   33   |             |
+|117 |    ^    |   34   |             |
+|118 |    ;    |   34   |             |
+|119 |    ]    |   35   |             |
+---------------------------- “‡·ÎËˆ‡ Ë‰ÂÌÚËÙËÍ‡ÚÓÓ‚ ------------------------
+
+|  N  |»Ì‰ÂÍÒ ‚ “À| “ËÔ Ë‰ÂÌÚËÙËÍ‡ÚÓ‡ |        »Ïˇ        | «Ì‡˜ÂÌËÂ (œ‡‡ÏÂÚ)
+|   0 |      3    |   line   literal   |                             LTRL1 |[14]Hello BMA-2025
+|   1 |      9    | number  variable   |                             mainx |0
+|   2 |     11    | number   literal   |                             LTRL2 |10
+|   3 |     15    | number  variable   |                             mainy |0
+|   4 |     21    | number  variable   |                             mainz |0
+|   5 |     30    |   line   literal   |                             LTRL3 |[11]10 + 0xA = 
+|   6 |     39    |   line  variable   |                            mains1 |[0]
+|   7 |     41    |   line   literal   |                             LTRL4 |[11]Test String
+|   8 |     45    |   line  variable   |                            mains2 |[0]
+|   9 |     47    |   line   literal   |                             LTRL5 |[15]               
+|  10 |     51    |   line  LIB FUNC   |                         stringcpy | P0:line |
+|  11 |     57    |   line   literal   |                             LTRL6 |[8]Copied: 
+|  12 |     66    | number  variable   |                           mainlen |0
+|  13 |     70    | number  LIB FUNC   |                         stringlen | P0:line |
+|  14 |     76    |   line   literal   |                             LTRL7 |[8]Length: 
+|  15 |     84    |   line   literal   |                             LTRL8 |[5]Loop:
+|  16 |     90    | number  variable   |                             maini |0
+|  17 |     96    | number   literal   |                             LTRL9 |0
+|  18 |    100    | number   literal   |                            LTRL10 |5
+|  19 |    106    | number   literal   |                            LTRL11 |1
+|  20 |    113    |   line   literal   |                            LTRL12 |[1] 
+
+-------------------------------------------------------------------------
+
+
+-----------------  À≈ —≈Ã€ —ŒŒ“¬≈“—“¬”ﬁŸ»≈ »—’ŒƒÕŒÃ”  Œƒ” ---------------------
+
+  1 | m[
+  2 | ol[0];
+  3 | ^;
+  5 | nti[1]=l[2];
+  6 | nti[3]=l[2];
+  7 | nti[4];
+  8 | i[4]=i[1]+i[3];
+  9 | ol[5];
+ 10 | oi[4];
+ 11 | ^;
+ 13 | nti[6]=l[7];
+ 14 | nti[8]=l[9];
+ 15 | i[8]=i[10](i[8]);
+ 16 | ol[11];
+ 17 | oi[8];
+ 18 | ^;
+ 20 | nti[12];
+ 21 | i[12]=i[13](i[8]);
+ 22 | ol[14];
+ 23 | oi[12];
+ 24 | ^;
+ 26 | ol[15];
+ 27 | ^;
+ 29 | nti[16];
+ 30 | c(i[16]=l[17];i[16]<l[18];i[16]=i[16]+l[19])[
+ 31 | oi[16];
+ 32 | ol[20];
+ 33 | ];
+ 34 | ^;
+ 35 | ]
+-------------------------------------------------------------------------
+
+ÿ‡„ :œ‡‚ËÎÓ             ¬ıÓ‰Ì‡ˇ ÎÂÌÚ‡                 —ÚÂÍ                
+0   :S->m[K]             m[ol;^;nti=l;nti=l;nti;i=     S$                  
+1   : SAVESTATE:          1
+1   :                    m[ol;^;nti=l;nti=l;nti;i=     m[K]$               
+2   :                    [ol;^;nti=l;nti=l;nti;i=i     [K]$                
+3   :                    ol;^;nti=l;nti=l;nti;i=i+     K]$                 
+4   :K->oV;K             ol;^;nti=l;nti=l;nti;i=i+     K]$                 
+5   : SAVESTATE:          2
+5   :                    ol;^;nti=l;nti=l;nti;i=i+     oV;K]$              
+6   :                    l;^;nti=l;nti=l;nti;i=i+i     V;K]$               
+7   :V->l                l;^;nti=l;nti=l;nti;i=i+i     V;K]$               
+8   : SAVESTATE:          3
+8   :                    l;^;nti=l;nti=l;nti;i=i+i     l;K]$               
+9   :                    ;^;nti=l;nti=l;nti;i=i+i;     ;K]$                
+10  :                    ^;nti=l;nti=l;nti;i=i+i;o     K]$                 
+11  :K->^;K              ^;nti=l;nti=l;nti;i=i+i;o     K]$                 
+12  : SAVESTATE:          4
+12  :                    ^;nti=l;nti=l;nti;i=i+i;o     ^;K]$               
+13  :                    ;nti=l;nti=l;nti;i=i+i;ol     ;K]$                
+14  :                    nti=l;nti=l;nti;i=i+i;ol;     K]$                 
+15  :K->nti=V;K          nti=l;nti=l;nti;i=i+i;ol;     K]$                 
+16  : SAVESTATE:          5
+16  :                    nti=l;nti=l;nti;i=i+i;ol;     nti=V;K]$           
+17  :                    ti=l;nti=l;nti;i=i+i;ol;o     ti=V;K]$            
+18  :                    i=l;nti=l;nti;i=i+i;ol;oi     i=V;K]$             
+19  :                    =l;nti=l;nti;i=i+i;ol;oi;     =V;K]$              
+20  :                    l;nti=l;nti;i=i+i;ol;oi;^     V;K]$               
+21  :V->l                l;nti=l;nti;i=i+i;ol;oi;^     V;K]$               
+22  : SAVESTATE:          6
+22  :                    l;nti=l;nti;i=i+i;ol;oi;^     l;K]$               
+23  :                    ;nti=l;nti;i=i+i;ol;oi;^;     ;K]$                
+24  :                    nti=l;nti;i=i+i;ol;oi;^;n     K]$                 
+25  :K->nti=V;K          nti=l;nti;i=i+i;ol;oi;^;n     K]$                 
+26  : SAVESTATE:          7
+26  :                    nti=l;nti;i=i+i;ol;oi;^;n     nti=V;K]$           
+27  :                    ti=l;nti;i=i+i;ol;oi;^;nt     ti=V;K]$            
+28  :                    i=l;nti;i=i+i;ol;oi;^;nti     i=V;K]$             
+29  :                    =l;nti;i=i+i;ol;oi;^;nti=     =V;K]$              
+30  :                    l;nti;i=i+i;ol;oi;^;nti=l     V;K]$               
+31  :V->l                l;nti;i=i+i;ol;oi;^;nti=l     V;K]$               
+32  : SAVESTATE:          8
+32  :                    l;nti;i=i+i;ol;oi;^;nti=l     l;K]$               
+33  :                    ;nti;i=i+i;ol;oi;^;nti=l;     ;K]$                
+34  :                    nti;i=i+i;ol;oi;^;nti=l;n     K]$                 
+35  :K->nti=V;K          nti;i=i+i;ol;oi;^;nti=l;n     K]$                 
+36  : SAVESTATE:          9
+36  :                    nti;i=i+i;ol;oi;^;nti=l;n     nti=V;K]$           
+37  :                    ti;i=i+i;ol;oi;^;nti=l;nt     ti=V;K]$            
+38  :                    i;i=i+i;ol;oi;^;nti=l;nti     i=V;K]$             
+39  :                    ;i=i+i;ol;oi;^;nti=l;nti=     =V;K]$              
+40  : TS_NOK/NS_NORULECH¿IN
+40  : RESSTATE            
+40  :                    nti;i=i+i;ol;oi;^;nti=l;n     K]$                 
+41  :K->nti;K            nti;i=i+i;ol;oi;^;nti=l;n     K]$                 
+42  : SAVESTATE:          9
+42  :                    nti;i=i+i;ol;oi;^;nti=l;n     nti;K]$             
+43  :                    ti;i=i+i;ol;oi;^;nti=l;nt     ti;K]$              
+44  :                    i;i=i+i;ol;oi;^;nti=l;nti     i;K]$               
+45  :                    ;i=i+i;ol;oi;^;nti=l;nti=     ;K]$                
+46  :                    i=i+i;ol;oi;^;nti=l;nti=l     K]$                 
+47  :K->i=W;K            i=i+i;ol;oi;^;nti=l;nti=l     K]$                 
+48  : SAVESTATE:          10
+48  :                    i=i+i;ol;oi;^;nti=l;nti=l     i=W;K]$             
+49  :                    =i+i;ol;oi;^;nti=l;nti=l;     =W;K]$              
+50  :                    i+i;ol;oi;^;nti=l;nti=l;i     W;K]$               
+51  :W->i                i+i;ol;oi;^;nti=l;nti=l;i     W;K]$               
+52  : SAVESTATE:          11
+52  :                    i+i;ol;oi;^;nti=l;nti=l;i     i;K]$               
+53  :                    +i;ol;oi;^;nti=l;nti=l;i=     ;K]$                
+54  : TS_NOK/NS_NORULECH¿IN
+54  : RESSTATE            
+54  :                    i+i;ol;oi;^;nti=l;nti=l;i     W;K]$               
+55  :W->iF               i+i;ol;oi;^;nti=l;nti=l;i     W;K]$               
+56  : SAVESTATE:          11
+56  :                    i+i;ol;oi;^;nti=l;nti=l;i     iF;K]$              
+57  :                    +i;ol;oi;^;nti=l;nti=l;i=     F;K]$               
+58  : TNS_NORULECHAIN/NS_NORULE
+58  : RESSTATE            
+58  :                    i+i;ol;oi;^;nti=l;nti=l;i     W;K]$               
+59  :W->iAW              i+i;ol;oi;^;nti=l;nti=l;i     W;K]$               
+60  : SAVESTATE:          11
+60  :                    i+i;ol;oi;^;nti=l;nti=l;i     iAW;K]$             
+61  :                    +i;ol;oi;^;nti=l;nti=l;i=     AW;K]$              
+62  :A->+                +i;ol;oi;^;nti=l;nti=l;i=     AW;K]$              
+63  : SAVESTATE:          12
+63  :                    +i;ol;oi;^;nti=l;nti=l;i=     +W;K]$              
+64  :                    i;ol;oi;^;nti=l;nti=l;i=i     W;K]$               
+65  :W->i                i;ol;oi;^;nti=l;nti=l;i=i     W;K]$               
+66  : SAVESTATE:          13
+66  :                    i;ol;oi;^;nti=l;nti=l;i=i     i;K]$               
+67  :                    ;ol;oi;^;nti=l;nti=l;i=i(     ;K]$                
+68  :                    ol;oi;^;nti=l;nti=l;i=i(i     K]$                 
+69  :K->oV;K             ol;oi;^;nti=l;nti=l;i=i(i     K]$                 
+70  : SAVESTATE:          14
+70  :                    ol;oi;^;nti=l;nti=l;i=i(i     oV;K]$              
+71  :                    l;oi;^;nti=l;nti=l;i=i(i)     V;K]$               
+72  :V->l                l;oi;^;nti=l;nti=l;i=i(i)     V;K]$               
+73  : SAVESTATE:          15
+73  :                    l;oi;^;nti=l;nti=l;i=i(i)     l;K]$               
+74  :                    ;oi;^;nti=l;nti=l;i=i(i);     ;K]$                
+75  :                    oi;^;nti=l;nti=l;i=i(i);o     K]$                 
+76  :K->oV;K             oi;^;nti=l;nti=l;i=i(i);o     K]$                 
+77  : SAVESTATE:          16
+77  :                    oi;^;nti=l;nti=l;i=i(i);o     oV;K]$              
+78  :                    i;^;nti=l;nti=l;i=i(i);ol     V;K]$               
+79  :V->i                i;^;nti=l;nti=l;i=i(i);ol     V;K]$               
+80  : SAVESTATE:          17
+80  :                    i;^;nti=l;nti=l;i=i(i);ol     i;K]$               
+81  :                    ;^;nti=l;nti=l;i=i(i);ol;     ;K]$                
+82  :                    ^;nti=l;nti=l;i=i(i);ol;o     K]$                 
+83  :K->^;K              ^;nti=l;nti=l;i=i(i);ol;o     K]$                 
+84  : SAVESTATE:          18
+84  :                    ^;nti=l;nti=l;i=i(i);ol;o     ^;K]$               
+85  :                    ;nti=l;nti=l;i=i(i);ol;oi     ;K]$                
+86  :                    nti=l;nti=l;i=i(i);ol;oi;     K]$                 
+87  :K->nti=V;K          nti=l;nti=l;i=i(i);ol;oi;     K]$                 
+88  : SAVESTATE:          19
+88  :                    nti=l;nti=l;i=i(i);ol;oi;     nti=V;K]$           
+89  :                    ti=l;nti=l;i=i(i);ol;oi;^     ti=V;K]$            
+90  :                    i=l;nti=l;i=i(i);ol;oi;^;     i=V;K]$             
+91  :                    =l;nti=l;i=i(i);ol;oi;^;n     =V;K]$              
+92  :                    l;nti=l;i=i(i);ol;oi;^;nt     V;K]$               
+93  :V->l                l;nti=l;i=i(i);ol;oi;^;nt     V;K]$               
+94  : SAVESTATE:          20
+94  :                    l;nti=l;i=i(i);ol;oi;^;nt     l;K]$               
+95  :                    ;nti=l;i=i(i);ol;oi;^;nti     ;K]$                
+96  :                    nti=l;i=i(i);ol;oi;^;nti;     K]$                 
+97  :K->nti=V;K          nti=l;i=i(i);ol;oi;^;nti;     K]$                 
+98  : SAVESTATE:          21
+98  :                    nti=l;i=i(i);ol;oi;^;nti;     nti=V;K]$           
+99  :                    ti=l;i=i(i);ol;oi;^;nti;i     ti=V;K]$            
+100 :                    i=l;i=i(i);ol;oi;^;nti;i=     i=V;K]$             
+101 :                    =l;i=i(i);ol;oi;^;nti;i=i     =V;K]$              
+102 :                    l;i=i(i);ol;oi;^;nti;i=i(     V;K]$               
+103 :V->l                l;i=i(i);ol;oi;^;nti;i=i(     V;K]$               
+104 : SAVESTATE:          22
+104 :                    l;i=i(i);ol;oi;^;nti;i=i(     l;K]$               
+105 :                    ;i=i(i);ol;oi;^;nti;i=i(i     ;K]$                
+106 :                    i=i(i);ol;oi;^;nti;i=i(i)     K]$                 
+107 :K->i=W;K            i=i(i);ol;oi;^;nti;i=i(i)     K]$                 
+108 : SAVESTATE:          23
+108 :                    i=i(i);ol;oi;^;nti;i=i(i)     i=W;K]$             
+109 :                    =i(i);ol;oi;^;nti;i=i(i);     =W;K]$              
+110 :                    i(i);ol;oi;^;nti;i=i(i);o     W;K]$               
+111 :W->i                i(i);ol;oi;^;nti;i=i(i);o     W;K]$               
+112 : SAVESTATE:          24
+112 :                    i(i);ol;oi;^;nti;i=i(i);o     i;K]$               
+113 :                    (i);ol;oi;^;nti;i=i(i);ol     ;K]$                
+114 : TS_NOK/NS_NORULECH¿IN
+114 : RESSTATE            
+114 :                    i(i);ol;oi;^;nti;i=i(i);o     W;K]$               
+115 :W->iF               i(i);ol;oi;^;nti;i=i(i);o     W;K]$               
+116 : SAVESTATE:          24
+116 :                    i(i);ol;oi;^;nti;i=i(i);o     iF;K]$              
+117 :                    (i);ol;oi;^;nti;i=i(i);ol     F;K]$               
+118 :F->(N)              (i);ol;oi;^;nti;i=i(i);ol     F;K]$               
+119 : SAVESTATE:          25
+119 :                    (i);ol;oi;^;nti;i=i(i);ol     (N);K]$             
+120 :                    i);ol;oi;^;nti;i=i(i);ol;     N);K]$              
+121 :N->i                i);ol;oi;^;nti;i=i(i);ol;     N);K]$              
+122 : SAVESTATE:          26
+122 :                    i);ol;oi;^;nti;i=i(i);ol;     i);K]$              
+123 :                    );ol;oi;^;nti;i=i(i);ol;o     );K]$               
+124 :                    ;ol;oi;^;nti;i=i(i);ol;oi     ;K]$                
+125 :                    ol;oi;^;nti;i=i(i);ol;oi;     K]$                 
+126 :K->oV;K             ol;oi;^;nti;i=i(i);ol;oi;     K]$                 
+127 : SAVESTATE:          27
+127 :                    ol;oi;^;nti;i=i(i);ol;oi;     oV;K]$              
+128 :                    l;oi;^;nti;i=i(i);ol;oi;^     V;K]$               
+129 :V->l                l;oi;^;nti;i=i(i);ol;oi;^     V;K]$               
+130 : SAVESTATE:          28
+130 :                    l;oi;^;nti;i=i(i);ol;oi;^     l;K]$               
+131 :                    ;oi;^;nti;i=i(i);ol;oi;^;     ;K]$                
+132 :                    oi;^;nti;i=i(i);ol;oi;^;o     K]$                 
+133 :K->oV;K             oi;^;nti;i=i(i);ol;oi;^;o     K]$                 
+134 : SAVESTATE:          29
+134 :                    oi;^;nti;i=i(i);ol;oi;^;o     oV;K]$              
+135 :                    i;^;nti;i=i(i);ol;oi;^;ol     V;K]$               
+136 :V->i                i;^;nti;i=i(i);ol;oi;^;ol     V;K]$               
+137 : SAVESTATE:          30
+137 :                    i;^;nti;i=i(i);ol;oi;^;ol     i;K]$               
+138 :                    ;^;nti;i=i(i);ol;oi;^;ol;     ;K]$                
+139 :                    ^;nti;i=i(i);ol;oi;^;ol;^     K]$                 
+140 :K->^;K              ^;nti;i=i(i);ol;oi;^;ol;^     K]$                 
+141 : SAVESTATE:          31
+141 :                    ^;nti;i=i(i);ol;oi;^;ol;^     ^;K]$               
+142 :                    ;nti;i=i(i);ol;oi;^;ol;^;     ;K]$                
+143 :                    nti;i=i(i);ol;oi;^;ol;^;n     K]$                 
+144 :K->nti=V;K          nti;i=i(i);ol;oi;^;ol;^;n     K]$                 
+145 : SAVESTATE:          32
+145 :                    nti;i=i(i);ol;oi;^;ol;^;n     nti=V;K]$           
+146 :                    ti;i=i(i);ol;oi;^;ol;^;nt     ti=V;K]$            
+147 :                    i;i=i(i);ol;oi;^;ol;^;nti     i=V;K]$             
+148 :                    ;i=i(i);ol;oi;^;ol;^;nti;     =V;K]$              
+149 : TS_NOK/NS_NORULECH¿IN
+149 : RESSTATE            
+149 :                    nti;i=i(i);ol;oi;^;ol;^;n     K]$                 
+150 :K->nti;K            nti;i=i(i);ol;oi;^;ol;^;n     K]$                 
+151 : SAVESTATE:          32
+151 :                    nti;i=i(i);ol;oi;^;ol;^;n     nti;K]$             
+152 :                    ti;i=i(i);ol;oi;^;ol;^;nt     ti;K]$              
+153 :                    i;i=i(i);ol;oi;^;ol;^;nti     i;K]$               
+154 :                    ;i=i(i);ol;oi;^;ol;^;nti;     ;K]$                
+155 :                    i=i(i);ol;oi;^;ol;^;nti;c     K]$                 
+156 :K->i=W;K            i=i(i);ol;oi;^;ol;^;nti;c     K]$                 
+157 : SAVESTATE:          33
+157 :                    i=i(i);ol;oi;^;ol;^;nti;c     i=W;K]$             
+158 :                    =i(i);ol;oi;^;ol;^;nti;c(     =W;K]$              
+159 :                    i(i);ol;oi;^;ol;^;nti;c(i     W;K]$               
+160 :W->i                i(i);ol;oi;^;ol;^;nti;c(i     W;K]$               
+161 : SAVESTATE:          34
+161 :                    i(i);ol;oi;^;ol;^;nti;c(i     i;K]$               
+162 :                    (i);ol;oi;^;ol;^;nti;c(i=     ;K]$                
+163 : TS_NOK/NS_NORULECH¿IN
+163 : RESSTATE            
+163 :                    i(i);ol;oi;^;ol;^;nti;c(i     W;K]$               
+164 :W->iF               i(i);ol;oi;^;ol;^;nti;c(i     W;K]$               
+165 : SAVESTATE:          34
+165 :                    i(i);ol;oi;^;ol;^;nti;c(i     iF;K]$              
+166 :                    (i);ol;oi;^;ol;^;nti;c(i=     F;K]$               
+167 :F->(N)              (i);ol;oi;^;ol;^;nti;c(i=     F;K]$               
+168 : SAVESTATE:          35
+168 :                    (i);ol;oi;^;ol;^;nti;c(i=     (N);K]$             
+169 :                    i);ol;oi;^;ol;^;nti;c(i=l     N);K]$              
+170 :N->i                i);ol;oi;^;ol;^;nti;c(i=l     N);K]$              
+171 : SAVESTATE:          36
+171 :                    i);ol;oi;^;ol;^;nti;c(i=l     i);K]$              
+172 :                    );ol;oi;^;ol;^;nti;c(i=l;     );K]$               
+173 :                    ;ol;oi;^;ol;^;nti;c(i=l;i     ;K]$                
+174 :                    ol;oi;^;ol;^;nti;c(i=l;i<     K]$                 
+175 :K->oV;K             ol;oi;^;ol;^;nti;c(i=l;i<     K]$                 
+176 : SAVESTATE:          37
+176 :                    ol;oi;^;ol;^;nti;c(i=l;i<     oV;K]$              
+177 :                    l;oi;^;ol;^;nti;c(i=l;i<l     V;K]$               
+178 :V->l                l;oi;^;ol;^;nti;c(i=l;i<l     V;K]$               
+179 : SAVESTATE:          38
+179 :                    l;oi;^;ol;^;nti;c(i=l;i<l     l;K]$               
+180 :                    ;oi;^;ol;^;nti;c(i=l;i<l;     ;K]$                
+181 :                    oi;^;ol;^;nti;c(i=l;i<l;i     K]$                 
+182 :K->oV;K             oi;^;ol;^;nti;c(i=l;i<l;i     K]$                 
+183 : SAVESTATE:          39
+183 :                    oi;^;ol;^;nti;c(i=l;i<l;i     oV;K]$              
+184 :                    i;^;ol;^;nti;c(i=l;i<l;i=     V;K]$               
+185 :V->i                i;^;ol;^;nti;c(i=l;i<l;i=     V;K]$               
+186 : SAVESTATE:          40
+186 :                    i;^;ol;^;nti;c(i=l;i<l;i=     i;K]$               
+187 :                    ;^;ol;^;nti;c(i=l;i<l;i=i     ;K]$                
+188 :                    ^;ol;^;nti;c(i=l;i<l;i=i+     K]$                 
+189 :K->^;K              ^;ol;^;nti;c(i=l;i<l;i=i+     K]$                 
+190 : SAVESTATE:          41
+190 :                    ^;ol;^;nti;c(i=l;i<l;i=i+     ^;K]$               
+191 :                    ;ol;^;nti;c(i=l;i<l;i=i+l     ;K]$                
+192 :                    ol;^;nti;c(i=l;i<l;i=i+l)     K]$                 
+193 :K->oV;K             ol;^;nti;c(i=l;i<l;i=i+l)     K]$                 
+194 : SAVESTATE:          42
+194 :                    ol;^;nti;c(i=l;i<l;i=i+l)     oV;K]$              
+195 :                    l;^;nti;c(i=l;i<l;i=i+l)[     V;K]$               
+196 :V->l                l;^;nti;c(i=l;i<l;i=i+l)[     V;K]$               
+197 : SAVESTATE:          43
+197 :                    l;^;nti;c(i=l;i<l;i=i+l)[     l;K]$               
+198 :                    ;^;nti;c(i=l;i<l;i=i+l)[o     ;K]$                
+199 :                    ^;nti;c(i=l;i<l;i=i+l)[oi     K]$                 
+200 :K->^;K              ^;nti;c(i=l;i<l;i=i+l)[oi     K]$                 
+201 : SAVESTATE:          44
+201 :                    ^;nti;c(i=l;i<l;i=i+l)[oi     ^;K]$               
+202 :                    ;nti;c(i=l;i<l;i=i+l)[oi;     ;K]$                
+203 :                    nti;c(i=l;i<l;i=i+l)[oi;o     K]$                 
+204 :K->nti=V;K          nti;c(i=l;i<l;i=i+l)[oi;o     K]$                 
+205 : SAVESTATE:          45
+205 :                    nti;c(i=l;i<l;i=i+l)[oi;o     nti=V;K]$           
+206 :                    ti;c(i=l;i<l;i=i+l)[oi;ol     ti=V;K]$            
+207 :                    i;c(i=l;i<l;i=i+l)[oi;ol;     i=V;K]$             
+208 :                    ;c(i=l;i<l;i=i+l)[oi;ol;]     =V;K]$              
+209 : TS_NOK/NS_NORULECH¿IN
+209 : RESSTATE            
+209 :                    nti;c(i=l;i<l;i=i+l)[oi;o     K]$                 
+210 :K->nti;K            nti;c(i=l;i<l;i=i+l)[oi;o     K]$                 
+211 : SAVESTATE:          45
+211 :                    nti;c(i=l;i<l;i=i+l)[oi;o     nti;K]$             
+212 :                    ti;c(i=l;i<l;i=i+l)[oi;ol     ti;K]$              
+213 :                    i;c(i=l;i<l;i=i+l)[oi;ol;     i;K]$               
+214 :                    ;c(i=l;i<l;i=i+l)[oi;ol;]     ;K]$                
+215 :                    c(i=l;i<l;i=i+l)[oi;ol;];     K]$                 
+216 :K->c(i=W;Z;i=W)[K];Kc(i=l;i<l;i=i+l)[oi;ol;];     K]$                 
+217 : SAVESTATE:          46
+217 :                    c(i=l;i<l;i=i+l)[oi;ol;];     c(i=W;Z;i=W)[K];K]$ 
+218 :                    (i=l;i<l;i=i+l)[oi;ol;];^     (i=W;Z;i=W)[K];K]$  
+219 :                    i=l;i<l;i=i+l)[oi;ol;];^;     i=W;Z;i=W)[K];K]$   
+220 :                    =l;i<l;i=i+l)[oi;ol;];^;]     =W;Z;i=W)[K];K]$    
+221 :                    l;i<l;i=i+l)[oi;ol;];^;]      W;Z;i=W)[K];K]$     
+222 :W->l                l;i<l;i=i+l)[oi;ol;];^;]      W;Z;i=W)[K];K]$     
+223 : SAVESTATE:          47
+223 :                    l;i<l;i=i+l)[oi;ol;];^;]      l;Z;i=W)[K];K]$     
+224 :                    ;i<l;i=i+l)[oi;ol;];^;]       ;Z;i=W)[K];K]$      
+225 :                    i<l;i=i+l)[oi;ol;];^;]        Z;i=W)[K];K]$       
+226 :Z->iLi              i<l;i=i+l)[oi;ol;];^;]        Z;i=W)[K];K]$       
+227 : SAVESTATE:          48
+227 :                    i<l;i=i+l)[oi;ol;];^;]        iLi;i=W)[K];K]$     
+228 :                    <l;i=i+l)[oi;ol;];^;]         Li;i=W)[K];K]$      
+229 :L-><                <l;i=i+l)[oi;ol;];^;]         Li;i=W)[K];K]$      
+230 : SAVESTATE:          49
+230 :                    <l;i=i+l)[oi;ol;];^;]         <i;i=W)[K];K]$      
+231 :                    l;i=i+l)[oi;ol;];^;]          i;i=W)[K];K]$       
+232 : TS_NOK/NS_NORULECH¿IN
+232 : RESSTATE            
+232 :                    <l;i=i+l)[oi;ol;];^;]         Li;i=W)[K];K]$      
+233 : TNS_NORULECHAIN/NS_NORULE
+233 : RESSTATE            
+233 :                    i<l;i=i+l)[oi;ol;];^;]        Z;i=W)[K];K]$       
+234 :Z->iLl              i<l;i=i+l)[oi;ol;];^;]        Z;i=W)[K];K]$       
+235 : SAVESTATE:          48
+235 :                    i<l;i=i+l)[oi;ol;];^;]        iLl;i=W)[K];K]$     
+236 :                    <l;i=i+l)[oi;ol;];^;]         Ll;i=W)[K];K]$      
+237 :L-><                <l;i=i+l)[oi;ol;];^;]         Ll;i=W)[K];K]$      
+238 : SAVESTATE:          49
+238 :                    <l;i=i+l)[oi;ol;];^;]         <l;i=W)[K];K]$      
+239 :                    l;i=i+l)[oi;ol;];^;]          l;i=W)[K];K]$       
+240 :                    ;i=i+l)[oi;ol;];^;]           ;i=W)[K];K]$        
+241 :                    i=i+l)[oi;ol;];^;]            i=W)[K];K]$         
+242 :                    =i+l)[oi;ol;];^;]             =W)[K];K]$          
+243 :                    i+l)[oi;ol;];^;]              W)[K];K]$           
+244 :W->i                i+l)[oi;ol;];^;]              W)[K];K]$           
+245 : SAVESTATE:          50
+245 :                    i+l)[oi;ol;];^;]              i)[K];K]$           
+246 :                    +l)[oi;ol;];^;]               )[K];K]$            
+247 : TS_NOK/NS_NORULECH¿IN
+247 : RESSTATE            
+247 :                    i+l)[oi;ol;];^;]              W)[K];K]$           
+248 :W->iF               i+l)[oi;ol;];^;]              W)[K];K]$           
+249 : SAVESTATE:          50
+249 :                    i+l)[oi;ol;];^;]              iF)[K];K]$          
+250 :                    +l)[oi;ol;];^;]               F)[K];K]$           
+251 : TNS_NORULECHAIN/NS_NORULE
+251 : RESSTATE            
+251 :                    i+l)[oi;ol;];^;]              W)[K];K]$           
+252 :W->iAW              i+l)[oi;ol;];^;]              W)[K];K]$           
+253 : SAVESTATE:          50
+253 :                    i+l)[oi;ol;];^;]              iAW)[K];K]$         
+254 :                    +l)[oi;ol;];^;]               AW)[K];K]$          
+255 :A->+                +l)[oi;ol;];^;]               AW)[K];K]$          
+256 : SAVESTATE:          51
+256 :                    +l)[oi;ol;];^;]               +W)[K];K]$          
+257 :                    l)[oi;ol;];^;]                W)[K];K]$           
+258 :W->l                l)[oi;ol;];^;]                W)[K];K]$           
+259 : SAVESTATE:          52
+259 :                    l)[oi;ol;];^;]                l)[K];K]$           
+260 :                    )[oi;ol;];^;]                 )[K];K]$            
+261 :                    [oi;ol;];^;]                  [K];K]$             
+262 :                    oi;ol;];^;]                   K];K]$              
+263 :K->oV;K             oi;ol;];^;]                   K];K]$              
+264 : SAVESTATE:          53
+264 :                    oi;ol;];^;]                   oV;K];K]$           
+265 :                    i;ol;];^;]                    V;K];K]$            
+266 :V->i                i;ol;];^;]                    V;K];K]$            
+267 : SAVESTATE:          54
+267 :                    i;ol;];^;]                    i;K];K]$            
+268 :                    ;ol;];^;]                     ;K];K]$             
+269 :                    ol;];^;]                      K];K]$              
+270 :K->oV;K             ol;];^;]                      K];K]$              
+271 : SAVESTATE:          55
+271 :                    ol;];^;]                      oV;K];K]$           
+272 :                    l;];^;]                       V;K];K]$            
+273 :V->l                l;];^;]                       V;K];K]$            
+274 : SAVESTATE:          56
+274 :                    l;];^;]                       l;K];K]$            
+275 :                    ;];^;]                        ;K];K]$             
+276 :                    ];^;]                         K];K]$              
+277 : TNS_NORULECHAIN/NS_NORULE
+277 : RESSTATE            
+277 :                    l;];^;]                       V;K];K]$            
+278 : TNS_NORULECHAIN/NS_NORULE
+278 : RESSTATE            
+278 :                    ol;];^;]                      K];K]$              
+279 :K->oV;              ol;];^;]                      K];K]$              
+280 : SAVESTATE:          55
+280 :                    ol;];^;]                      oV;];K]$            
+281 :                    l;];^;]                       V;];K]$             
+282 :V->l                l;];^;]                       V;];K]$             
+283 : SAVESTATE:          56
+283 :                    l;];^;]                       l;];K]$             
+284 :                    ;];^;]                        ;];K]$              
+285 :                    ];^;]                         ];K]$               
+286 :                    ;^;]                          ;K]$                
+287 :                    ^;]                           K]$                 
+288 :K->^;K              ^;]                           K]$                 
+289 : SAVESTATE:          57
+289 :                    ^;]                           ^;K]$               
+290 :                    ;]                            ;K]$                
+291 :                    ]                             K]$                 
+292 : TNS_NORULECHAIN/NS_NORULE
+292 : RESSTATE            
+292 :                    ^;]                           K]$                 
+293 :K->^;               ^;]                           K]$                 
+294 : SAVESTATE:          57
+294 :                    ^;]                           ^;]$                
+295 :                    ;]                            ;]$                 
+296 :                    ]                             ]$                  
+297 :                                                  $                   
+298 : LENTA_END           
+299 : ------>LENTA_END    
+-------------------------------------------------------------------------------------
+0   :‚ÒÂ„Ó ÒÚÓÍ 120, ÒËÌÚ‡ÍÒË˜ÂÒÍËÈ ‡Ì‡ÎËÁ ‚˚ÔÓÎÌÂÌ ·ÂÁ Ó¯Ë·ÓÍ 
+0   : S->m[K]             
+2   : K->oV;K             
+3   : V->l                
+5   : K->^;K              
+7   : K->nti=V;K          
+11  : V->l                
+13  : K->nti=V;K          
+17  : V->l                
+19  : K->nti;K            
+23  : K->i=W;K            
+25  : W->iAW              
+26  : A->+                
+27  : W->i                
+29  : K->oV;K             
+30  : V->l                
+32  : K->oV;K             
+33  : V->i                
+35  : K->^;K              
+37  : K->nti=V;K          
+41  : V->l                
+43  : K->nti=V;K          
+47  : V->l                
+49  : K->i=W;K            
+51  : W->iF               
+52  : F->(N)              
+53  : N->i                
+56  : K->oV;K             
+57  : V->l                
+59  : K->oV;K             
+60  : V->i                
+62  : K->^;K              
+64  : K->nti;K            
+68  : K->i=W;K            
+70  : W->iF               
+71  : F->(N)              
+72  : N->i                
+75  : K->oV;K             
+76  : V->l                
+78  : K->oV;K             
+79  : V->i                
+81  : K->^;K              
+83  : K->oV;K             
+84  : V->l                
+86  : K->^;K              
+88  : K->nti;K            
+92  : K->c(i=W;Z;i=W)[K];K
+96  : W->l                
+98  : Z->iLl              
+99  : L-><                
+104 : W->iAW              
+105 : A->+                
+106 : W->l                
+109 : K->oV;K             
+110 : V->i                
+112 : K->oV;              
+113 : V->l                
+117 : K->^;               
+-------------------- ŒÕ≈◊Õ€≈ “¿¡À»÷€ À≈ —≈Ã » »ƒ≈Õ“»‘» ¿“Œ–Œ¬-------------------
+------------------------------ “¿¡À»÷¿ À≈ —≈Ã  ------------------------
+
+|  N | À≈ —≈Ã¿ | —“–Œ ¿ | »Õƒ≈ — ¬ “» |
+|0   | m       |  1     |             |
+|1   | [       |  1     |             |
+|2   | o       |  2     |             |
+|3   | l       |  2     |0            |
+|4   | ;       |  2     |             |
+|5   | ^       |  3     |             |
+|6   | ;       |  3     |             |
+|7   | n       |  5     |             |
+|8   | t       |  5     |             |
+|9   | i       |  5     |1            |
+|10  | =       |  5     |             |
+|11  | l       |  5     |2            |
+|12  | ;       |  5     |             |
+|13  | n       |  6     |             |
+|14  | t       |  6     |             |
+|15  | i       |  6     |3            |
+|16  | =       |  6     |             |
+|17  | l       |  6     |2            |
+|18  | ;       |  6     |             |
+|19  | n       |  7     |             |
+|20  | t       |  7     |             |
+|21  | i       |  7     |4            |
+|22  | ;       |  7     |             |
+|23  | i       |  8     |4            |
+|24  | =       |  8     |             |
+|25  | i       |  8     |1            |
+|26  | i       |  8     |3            |
+|27  | +       |  8     |             |
+|28  | ;       |  8     |             |
+|29  | o       |  9     |             |
+|30  | l       |  9     |5            |
+|31  | ;       |  9     |             |
+|32  | o       |  10    |             |
+|33  | i       |  10    |4            |
+|34  | ;       |  10    |             |
+|35  | ^       |  11    |             |
+|36  | ;       |  11    |             |
+|37  | n       |  13    |             |
+|38  | t       |  13    |             |
+|39  | i       |  13    |6            |
+|40  | =       |  13    |             |
+|41  | l       |  13    |7            |
+|42  | ;       |  13    |             |
+|43  | n       |  14    |             |
+|44  | t       |  14    |             |
+|45  | i       |  14    |8            |
+|46  | =       |  14    |             |
+|47  | l       |  14    |9            |
+|48  | ;       |  14    |             |
+|49  | i       |  15    |8            |
+|50  | =       |  15    |             |
+|51  | i       |  15    |10           |
+|52  | (       |  15    |             |
+|53  | i       |  15    |8            |
+|54  | )       |  15    |             |
+|55  | ;       |  15    |             |
+|56  | o       |  16    |             |
+|57  | l       |  16    |11           |
+|58  | ;       |  16    |             |
+|59  | o       |  17    |             |
+|60  | i       |  17    |8            |
+|61  | ;       |  17    |             |
+|62  | ^       |  18    |             |
+|63  | ;       |  18    |             |
+|64  | n       |  20    |             |
+|65  | t       |  20    |             |
+|66  | i       |  20    |12           |
+|67  | ;       |  20    |             |
+|68  | i       |  21    |12           |
+|69  | =       |  21    |             |
+|70  | i       |  21    |13           |
+|71  | (       |  21    |             |
+|72  | i       |  21    |8            |
+|73  | )       |  21    |             |
+|74  | ;       |  21    |             |
+|75  | o       |  22    |             |
+|76  | l       |  22    |14           |
+|77  | ;       |  22    |             |
+|78  | o       |  23    |             |
+|79  | i       |  23    |12           |
+|80  | ;       |  23    |             |
+|81  | ^       |  24    |             |
+|82  | ;       |  24    |             |
+|83  | o       |  26    |             |
+|84  | l       |  26    |15           |
+|85  | ;       |  26    |             |
+|86  | ^       |  27    |             |
+|87  | ;       |  27    |             |
+|88  | n       |  29    |             |
+|89  | t       |  29    |             |
+|90  | i       |  29    |16           |
+|91  | ;       |  29    |             |
+|92  | c       |  30    |             |
+|93  | (       |  30    |             |
+|94  | i       |  30    |16           |
+|95  | =       |  30    |             |
+|96  | l       |  30    |17           |
+|97  | ;       |  30    |             |
+|98  | i       |  30    |16           |
+|99  | <       |  30    |             |
+|100 | l       |  30    |18           |
+|101 | ;       |  30    |             |
+|102 | i       |  30    |16           |
+|103 | =       |  30    |             |
+|104 | i       |  30    |16           |
+|105 | l       |  30    |19           |
+|106 | +       |  30    |             |
+|107 | )       |  30    |             |
+|108 | [       |  30    |             |
+|109 | o       |  31    |             |
+|110 | i       |  31    |16           |
+|111 | ;       |  31    |             |
+|112 | o       |  32    |             |
+|113 | l       |  32    |20           |
+|114 | ;       |  32    |             |
+|115 | ]       |  33    |             |
+|116 | ;       |  33    |             |
+|117 | ^       |  34    |             |
+|118 | ;       |  34    |             |
+|119 | ]       |  35    |             |
+---------------------------- “‡·ÎËˆ‡ Ë‰ÂÌÚËÙËÍ‡ÚÓÓ‚ ------------------------
+
+|  N  |»Ì‰ÂÍÒ ‚ “À| “ËÔ Ë‰ÂÌÚËÙËÍ‡ÚÓ‡ |        »Ïˇ        | «Ì‡˜ÂÌËÂ (œ‡‡ÏÂÚ)
+|0    |  3        |   line   literal   |  LTRL1                            |[14]Hello BMA-2025
+|1    |  9        | number  variable   |  mainx                            |0
+|2    |  11       | number   literal   |  LTRL2                            |10
+|3    |  15       | number  variable   |  mainy                            |0
+|4    |  21       | number  variable   |  mainz                            |0
+|5    |  30       |   line   literal   |  LTRL3                            |[11]10 + 0xA = 
+|6    |  39       |   line  variable   |  mains1                           |[0]
+|7    |  41       |   line   literal   |  LTRL4                            |[11]Test String
+|8    |  45       |   line  variable   |  mains2                           |[0]
+|9    |  47       |   line   literal   |  LTRL5                            |[15]               
+|10   |  51       |   line  LIB FUNC   |  stringcpy                        | P0:line |
+|11   |  57       |   line   literal   |  LTRL6                            |[8]Copied: 
+|12   |  66       | number  variable   |  mainlen                          |0
+|13   |  70       | number  LIB FUNC   |  stringlen                        | P0:line |
+|14   |  76       |   line   literal   |  LTRL7                            |[8]Length: 
+|15   |  84       |   line   literal   |  LTRL8                            |[5]Loop:
+|16   |  90       | number  variable   |  maini                            |0
+|17   |  96       | number   literal   |  LTRL9                            |0
+|18   |  100      | number   literal   |  LTRL10                           |5
+|19   |  105      | number   literal   |  LTRL11                           |1
+|20   |  113      |   line   literal   |  LTRL12                           |[1] 
+
+-------------------------------------------------------------------------
+
+
+-----------------  À≈ —≈Ã€ —ŒŒ“¬≈“—“¬”ﬁŸ»≈ »—’ŒƒÕŒÃ”  Œƒ” ---------------------
+
+1   | m[
+2   | ol[0];
+3   | ^;
+5   | nti[1]=l[2];
+6   | nti[3]=l[2];
+7   | nti[4];
+8   | i[4]=i[1]i[3]+;
+9   | ol[5];
+10  | oi[4];
+11  | ^;
+13  | nti[6]=l[7];
+14  | nti[8]=l[9];
+15  | i[8]=i[10](i[8]);
+16  | ol[11];
+17  | oi[8];
+18  | ^;
+20  | nti[12];
+21  | i[12]=i[13](i[8]);
+22  | ol[14];
+23  | oi[12];
+24  | ^;
+26  | ol[15];
+27  | ^;
+29  | nti[16];
+30  | c(i[16]=l[17];i[16]<l[18];i[16]=i[16]l[19]+)[
+31  | oi[16];
+32  | ol[20];
+33  | ];
+34  | ^;
+35  | ]
+-------------------------------------------------------------------------
+
